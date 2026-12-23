@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10101f">
+  <title>Brainrot Battle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="logo">🧠 BRAINROT BATTLE</div>
+      <div class="tagline">Your brain vs the internet.</div>
+    </header>
+
+    <section id="home" class="panel">
+      <div class="emoji">⚡</div>
+      <h1>Are you chronically online?</h1>
+      <p>10 questions. 15 seconds each. No Googling!</p>
+
+      <div class="categories">
+        <span>😂 MEMES</span>
+        <span>🎬 POP CULTURE</span>
+        <span>🧠 KNOWLEDGE</span>
+      </div>
+
+      <button onclick="startGame()">START BATTLE 🚀</button>
+      <p class="record">Personal best: <strong id="best">0</strong></p>
+    </section>
+
+    <section id="quiz" class="panel hidden">
+      <div class="stats">
+        <span id="questionNo">1/10</span>
+        <span>⏱️ <strong id="timer">15</strong>s</span>
+        <span>⭐ <strong id="score">0</strong></span>
+      </div>
+
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+
+      <div id="category" class="category">MEMES</div>
+      <h2 id="question">Question goes here?</h2>
+      <div id="answers" class="answers"></div>
+      <p id="feedback" aria-live="polite"></p>
+    </section>
+
+    <section id="result" class="panel hidden">
+      <div class="emoji">🏆</div>
+      <h1>Battle Complete!</h1>
+      <h2 id="finalScore">0/10</h2>
+      <p id="rank"></p>
+      <p id="accuracy"></p>
+      <button onclick="shareScore()">SHARE RESULT 📲</button>
+      <button class="secondary" onclick="startGame()">PLAY AGAIN 🔄</button>
+      <button class="secondary" onclick="goHome()">HOME</button>
+    </section>
+
+    <footer>Made for the internet generation 💜</footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
